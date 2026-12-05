@@ -1,0 +1,25 @@
+Branch_ID,Branch_Name,Zone,Store_Area_SqFt,Staff_Count,Monthly_Transactions,Monthly_Revenue_k,Operating_Cost_k
+BR-01,Station Square,Central,4200,18,14200,2450.5,1720.0
+BR-02,Lakeview Plaza,North,3800,15,11800,1980.0,1410.5
+BR-03,Harbor Road,South,5100,22,16900,3120.0,2190.0
+BR-04,Greenpark Avenue,West,3100,12,8900,1490.5,1150.0
+BR-05,City Center Mall,Central,6000,26,21500,4180.0,2890.0
+BR-06,Temple Street,East,2900,11,8400,1360.0,1040.5
+BR-07,Industrial Belt,North,4500,17,12600,2140.0,1620.0
+BR-08,Riverfront Market,South,3600,14,10900,1820.5,1310.0
+BR-09,University Gate,North,3400,14,13400,1910.0,1340.0
+BR-10,Airport Link,West,4800,19,14800,2690.0,1950.0
+BR-11,Old Town Bazaar,East,2700,10,7900,1240.0,980.0
+BR-12,Tech Park Phase 1,South,5400,23,18200,3490.5,2380.0
+BR-13,Hillview Colony,West,3300,13,9500,1580.0,1190.5
+BR-14,Railway Colony,East,3500,14,10200,1690.0,1280.0
+BR-15,Sector 14 Main,North,4100,16,12900,2210.0,1560.0
+BR-16,Marine Drive,South,4900,20,15600,2890.0,2040.0
+BR-17,Garden Enclave,West,3000,12,8700,1420.5,1110.0
+BR-18,Sunrise Avenue,Central,4600,19,15100,2640.0,1830.0
+BR-19,New Bus Stand,East,3200,13,9100,1510.0,
+BR-20,Meadows Cross,North,3700,15,11200,1875.0,1390.0
+BR-21,Port Trust Road,South,4400,18,13900,2410.0,1740.0
+BR-22,Westend Arcade,West,3900,16,12100,2090.0,1510.0
+BR-23,Heritage Chowk,East,2800,11,8100,1295.0,1020.0
+BR-24,Capital Square,Central,5600,24,19400,3780.0,2610.0
