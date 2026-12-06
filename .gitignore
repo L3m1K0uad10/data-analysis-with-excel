@@ -1,0 +1,6 @@
+# Ignore all Word documents
+*.docx
+
+# Ignore macOS system files
+.DS_Store
+
