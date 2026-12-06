@@ -1,0 +1,31 @@
+Record_ID,Survey_Date,District,Area_Type,Commodity_Group,Item_Name,CPI_Weight_Pct,Prev_Month_Price_INR,Curr_Month_Price_INR
+REC-001,2026-11-15,Khordha,Urban,Food & Beverages,Rice (Common),8.5,42.00,44.50
+REC-002,2026-11-15,Khordha,Urban,Food & Beverages,Tur Dal,4.2,148.00,159.00
+REC-003,2026-11-15,Khordha,Urban,Food & Beverages,Cooking Oil (1L),3.8,132.00,136.50
+REC-004,2026-11-15,Khordha,Urban,Fuel & Light,LPG Cylinder,5.1,855.00,855.00
+REC-005,2026-11-15,Khordha,Urban,Household Essentials,Soap & Detergent,2.4,68.00,70.00
+REC-006,2026-11-15,Cuttack,Urban,Food & Beverages,Rice (Common),8.5,41.50,43.00
+REC-007,2026-11-15,Cuttack,Urban,Food & Beverages,Tur Dal,4.2,146.00,155.50
+REC-008,2026-11-15,Cuttack,Urban,Food & Beverages,Cooking Oil (1L),3.8,130.00,134.00
+REC-009,2026-11-15,Cuttack,Urban,Fuel & Light,Electricity (100 kWh),4.6,410.00,425.00
+REC-010,2026-11-15,Cuttack,Urban,Household Essentials,Soap & Detergent,2.4,67.50,69.00
+REC-011,2026-11-16,Ganjam,Rural,Food & Beverages,Rice (Common),9.4,39.00,42.50
+REC-012,2026-11-16,Ganjam,Rural,Food & Beverages,Tur Dal,4.5,144.00,158.00
+REC-013,2026-11-16,Ganjam,Rural,Food & Beverages,Cooking Oil (1L),4.0,129.00,135.50
+REC-014,2026-11-16,Ganjam,Rural,Fuel & Light,LPG Cylinder,4.8,865.00,880.00
+REC-015,2026-11-16,Ganjam,Rural,Household Essentials,Soap & Detergent,2.2,66.00,67.50
+REC-016,2026-11-16,Sambalpur,Urban,Food & Beverages,Rice (Common),8.5,40.50,42.00
+REC-017,2026-11-16,Sambalpur,Urban,Food & Beverages,Tur Dal,4.2,Rs. 142.00,151.00
+REC-018,2026-11-16,Sambalpur,Urban,Food & Beverages,Cooking Oil (1L),3.8,131.00,133.50
+REC-019,2026-11-16,Sambalpur,Urban,Fuel & Light,Electricity (100 kWh),4.6,405.00,405.00
+REC-020,2026-11-16,Sambalpur,Urban,Household Essentials,Soap & Detergent,2.4,68.00,68.50
+REC-021,2026-11-17,Balasore,Rural,Food & Beverages,Rice (Common),9.4,40.00,43.20
+REC-022,2026-11-17,Balasore,Rural,Food & Beverages,Tur Dal,4.5,145.00,156.50
+REC-023,2026-11-17,Balasore,Rural,Food & Beverages,Cooking Oil (1L),4.0,130.50,137.00
+REC-024,17/11/2026,Balasore,Rural,Fuel & Light,LPG Cylinder,4.8,862.00,875.00
+REC-025,2026-11-17,Balasore,Rural,Household Essentials,Soap & Detergent,2.2,65.50,67.00
+REC-026,2026-11-18,Koraput,Rural,Food & Beverages,Rice (Common),9.4,38.50,42.80
+REC-027,2026-11-18,Koraput,Rural,Food & Beverages,Tur Dal,4.5,143.00,161.00
+REC-028,2026-11-18,Koraput,Rural,Food & Beverages,Cooking Oil (1L),4.0,131.50,139.00
+REC-029,2026-11-18,Koraput,Rural,Fuel & Light,LPG Cylinder,4.8,875.00,895.00
+REC-030,2026-11-18,Koraput,Rural,Household Essentials,Soap & Detergent,2.2,67.00,69.50

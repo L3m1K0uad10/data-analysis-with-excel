@@ -27,3 +27,28 @@ A designed 15-sessions data analysis with excel for economics and commerce for b
 * **Expected Deliverables**: Cleanly organized Excel workbook (`Raw_Data` + `Baseline_Analysis` tabs) + written analytical questions and initial findings.
 
 * **Connection to Next Session**: Moves from single-table summary formulas to inspecting data types, multi-column records, sorting, and filtering in an economics dataset.
+
+</br>
+
+## Session 02: Datasets, Data Types, Sorting & Filtering in Economic Analysis
+
+**Domain**: Economics (Consumer Price Index & District Commodity Prices)
+
+* **Learning Objectives**:
+    * Distinguish observations, variables, dimensions, and Excel data types (numeric, currency/index, date, text/categorical).
+    * Apply multi-level sorting and filtering without corrupting row integrity.
+    * Identify surface anomalies and price patterns across regions and commodity groups.
+
+* **Main Professional Scenario**: You assist an economic policy research unit tracking monthly retail prices and Consumer Price Index (CPI) baskets across 30 district-commodity records.
+
+* **Excel Concepts & Functions**: Data types, number & date formatting, Multi-Level Sort, AutoFilter, `SUBTOTAL` (for filtered views).
+
+* **Analytical Techniques**: Dataset profiling, structural auditing, exploratory slicing.
+
+* **Practical Tasks ( dataset ≥ 20 rows):** Audit column types on a 30-row regional price table, filter essential food vs. non-food items, sort highest month-over-month price jumps, and flag suspicious formatting errors.
+
+* **Homework Objectives ( dataset ≥ 20 rows):** Slice and sort a 28-row urban vs. rural household cost-of-living dataset to answer targeted inflation questions.
+
+* **Expected Deliverables**: Filtered/sorted analytical sheets + short Data Dictionary & Initial Observations note.
+
+* **Connection to Next Session**: Directly addresses the broken dates, extra spaces, and text-stored numbers uncovered during data profiling.
