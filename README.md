@@ -52,3 +52,28 @@ A designed 15-sessions data analysis with excel for economics and commerce for b
 * **Expected Deliverables**: Filtered/sorted analytical sheets + short Data Dictionary & Initial Observations note.
 
 * **Connection to Next Session**: Directly addresses the broken dates, extra spaces, and text-stored numbers uncovered during data profiling.
+
+</br>
+
+## Session 03: Cleaning Messy Text, Dates & Formatting Inconsistencies
+
+**Domain**: Commerce (E-Commerce & Wholesale Customer Order Records)
+
+* **Learning Objectives**:
+    * Diagnose hidden whitespace, inconsistent capitalization, concatenated codes, and text-formatted numbers/dates.
+    * Apply text and date functions non-destructively using helper columns and `Paste Values`.
+    * Maintain an auditable cleaning log explaining every transformation made.
+
+* **Main Professional Scenario**: A wholesale distributor's CRM/order export (32 order records) fails to group customer cities or sort order dates properly due to messy manual entry.
+
+* **Excel Concepts & Functions**: `TRIM`, `CLEAN`, `UPPER`, `LOWER`, `PROPER`, `LEFT`, `RIGHT`, `MID`, `LEN`, `FIND/SEARCH`, `DATEVALUE`, `VALUE`, Text-to-Columns, Paste Values.
+
+* **Analytical Techniques**: Data cleaning and preprocessing, data hygiene documentation.
+
+* **Practical Tasks ( dataset ≥ 20 rows)**: Standardize city names, parse region/product codes from SKU strings, convert text dates/amounts into valid Excel dates and numbers, and log changes.
+
+* **Homework Objectives ( dataset ≥ 20 rows)**: Clean a 30-row supplier invoice and delivery export while preserving an untouched raw tab.
+
+* **Expected Deliverables**: Cleaned order dataset + structured Data Cleaning Log.
+
+* **Connection to Next Session**: Builds on clean formatting to tackle missing values, duplicate records, validation rules, and visual anomaly alerts.
