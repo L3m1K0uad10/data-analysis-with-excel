@@ -1,0 +1,33 @@
+Order_ID,Order_Date_Raw,Customer_City_Raw,Order_Code_SKU,Channel,Units_Ordered,Order_Amount_Raw
+ORD-201,2026-12-01,"  bhubaneswar ",KIT-E-045,Wholesale,24,18500
+ORD-202,2026-12-01,CUTTACK,KIT-E-012,B2B Portal,15,11250
+ORD-203,01/12/2026,"Bhubaneswar ",OFF-E-088,Marketplace,8,9600
+ORD-204,2026-12-02,"  kolkata",OFF-E-019,Wholesale,40,46000
+ORD-205,02/12/2026,Kolkata  ,HOM-E-104,B2B Portal,18,16200
+ORD-206,2026-12-02,"  ranchi ",KIT-E-045,Marketplace,10,7800
+ORD-207,2026-12-03,"Patna  ",HOM-E-210,Wholesale,30,25500
+ORD-208,03/12/2026,"  BHUBANESWAR  ",OFF-E-088,B2B Portal,22,25300
+ORD-209,2026-12-03,raipur,HOM-C-104,Marketplace,12,10800
+ORD-210,2026-12-04,"  Indore  ",KIT-C-012,Wholesale,35,26250
+ORD-211,04/12/2026,"bhopal",OFF-C-019,B2B Portal,16,18400
+ORD-212,2026-12-04,"  CUTTACK  ",HOM-E-210,Marketplace,9,7650
+ORD-213,2026-12-05,"Kolkata",KIT-E-045,Wholesale,50,38500
+ORD-214,05/12/2026,"  patna ",OFF-E-019,B2B Portal,14,15400
+ORD-215,2026-12-05,"Ranchi  ",HOM-E-104,Marketplace,11,9900
+ORD-216,2026-12-06,"  indore",OFF-C-088,Wholesale,28,32200
+ORD-217,06/12/2026,"  Bhopal ",KIT-C-045,B2B Portal,20,15400
+ORD-218,2026-12-06,"raipur  ",OFF-C-019,Marketplace,13,14300
+ORD-219,2026-12-07,"  bhubaneswar",HOM-E-104,Wholesale,26,INR 23400
+ORD-220,07/12/2026,"Cuttack",KIT-E-012,B2B Portal,19,14250
+ORD-221,2026-12-07,"  KOLKATA ",OFF-E-088,Marketplace,14,"24,800"
+ORD-222,2026-12-08,"  ranchi",KIT-C-012,Wholesale,32,24000
+ORD-223,08/12/2026,"Patna",HOM-E-210,B2B Portal,17,14450
+ORD-224,2026-12-08,"  indore  ",KIT-C-045,Marketplace,7,5390
+ORD-225,2026-12-09,"Bhopal  ",OFF-C-088,Wholesale,45,51750
+ORD-226,09/12/2026,"  raipur ",KIT-C-012,B2B Portal,12,9000
+ORD-227,2026-12-09,"  bhubaneswar  ",OFF-E-019,Marketplace,10,11500
+ORD-228,2026-12-10,"CUTTACK",HOM-E-104,Wholesale,29,26100
+ORD-229,10/12/2026,"  kolkata  ",KIT-E-045,B2B Portal,21,16170
+ORD-230,2026-12-10,"Ranchi",OFF-E-088,Marketplace,15,17250
+ORD-231,2026-12-11,"  patna",KIT-E-012,Wholesale,38,28500
+ORD-232,11/12/2026,"  Indore",HOM-C-104,B2B Portal,16,14400
